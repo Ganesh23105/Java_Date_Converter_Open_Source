@@ -187,6 +187,7 @@ public class DateConverter {
         String dateStr = scanner.nextLine();
         System.out.println("Enter number of days to add (negative to subtract):");
         int days = scanner.nextInt();
+        scanner.nextLine(); // consume newline
         
         LocalDate date = parseDate(dateStr);
         if (date != null) {

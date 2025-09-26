@@ -30,6 +30,13 @@ A comprehensive command-line utility for converting dates between different form
    java DateConverter
    ```
 
+### How to Contribute
+1. Fork this repo.
+2. Create your feature branch: `git checkout -b feature/AmazingFeature`.
+3. Commit your changes: `git commit -m 'Add some AmazingFeature'`.
+4. Push to the branch: `git push origin feature/AmazingFeature`.
+5. Open a pull request.
+
 ## Usage
 
 ### Interactive Menu
@@ -196,6 +203,10 @@ This project is open source and available under the MIT License.
 - Date arithmetic operations
 - Interactive command-line interface
 
+### Troubleshooting
+- If you see `Could not parse date`, check the Supported Date Formats table.
+- If you get `ZoneRulesException`, the time zone identifier may be invalid (check [IANA TZ Database](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)).
+
 ## Support
 
 If you encounter any issues or have questions:
@@ -216,3 +227,5 @@ Planned features for future versions:
 - [ ] Holiday and business day calculations
 - [ ] Date range validation
 - [ ] Export results to various formats (JSON, XML, CSV)
+
+[MIT License](LICENSE)
